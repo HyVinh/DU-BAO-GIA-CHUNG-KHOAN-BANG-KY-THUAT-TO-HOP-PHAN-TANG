@@ -1,0 +1,5 @@
+Input_Feature,Coefficient
+ARIMA_Predicted_Close_Original,-0.041273
+LSTM_Predicted_Close_Original,0.464395
+GRU_Predicted_Close_Original,0.625216
+Intercept (w0),-4.992144

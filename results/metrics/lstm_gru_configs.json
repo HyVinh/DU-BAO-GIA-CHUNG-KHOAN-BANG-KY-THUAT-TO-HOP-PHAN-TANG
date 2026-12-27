@@ -1,0 +1,36 @@
+{
+  "LSTM": {
+    "10": {
+      "optimizer": "adam",
+      "batch_size": 32,
+      "learning_rate": 0.0001
+    },
+    "20": {
+      "optimizer": "adam",
+      "batch_size": 32,
+      "learning_rate": 0.0001
+    },
+    "30": {
+      "optimizer": "adam",
+      "batch_size": 8,
+      "learning_rate": 0.0001
+    }
+  },
+  "GRU": {
+    "10": {
+      "optimizer": "adam",
+      "batch_size": 32,
+      "learning_rate": 0.001
+    },
+    "20": {
+      "optimizer": "rmsprop",
+      "batch_size": 16,
+      "learning_rate": 0.0001
+    },
+    "30": {
+      "optimizer": "adam",
+      "batch_size": 32,
+      "learning_rate": 0.0001
+    }
+  }
+}

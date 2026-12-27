@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local archive of raw working drafts, large intermediate dumps & presentation videos
+_local_archive/
+
+# Large regenerated intermediate full-universe splits (>25 MB)
+data/processed/full_splits/
+data/processed/stock_processed_final.csv
+data/processed/stock_transformed_no_outlier_capping.csv
+
+# macOS / Windows OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
